@@ -1,36 +1,22 @@
-<h4 align="center">
- 
-![c633c20ede82f0e0ced7d570dbe3a1f3](https://imagenes.elpais.com/resizer/0i85DwSJJWPbIxgv2xrjoQwFuoM=/1960x0/cloudfront-eu-central-1.images.arcpublishing.com/prisa/OPGLTB6ZGERIU4Y2ZTJNUVVCRA.gif)
+![Xiomara Chunga Carrillo — Senior iOS Developer & Bioengineer](./xiomara-banner.png)
 
-<h1> Hi, I'm Xiomara Chunga Carrillo! <img src="https://phoneky.co.uk/thumbs/screensavers/down/new/love-romance/beatinghea_Gdp5beu9.gif" width="80"></h1>
-<img align='right' src="https://phoneky.co.uk/thumbs/screensavers/down/abstract/abstract_73mtxcqd.gif" width="290">
+I have 6+ years of experience building native iOS apps for sports, travel and banking. I've built features that let people manage digital debit cards, explore interactive maps and plan their day at a tournament.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=XiomaraChungaCarrillo&count_private=true&show_icons=true&include_all_commits=true&hide=contribs&theme=dracula)
+What happens when a web page inside an app fails to load? I've worked on caching, WebKit process recovery and accessible retry flows so people can get back to what they were doing.
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=XiomaraChungaCarrillo&count_private=true&layout=compact&theme=dracula)
+**My iOS stack** · Swift, SwiftUI, UIKit, Combine, Swift Concurrency, MVVM and XCTest.
 
+## Selected work
 
-<div> 
-  <a href="https://www.linkedin.com/in/chungaxiomara/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "xiomara.chunga@utec.edu.pe"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
+| Project | What you'll find |
+| --- | --- |
+| [SuperMarketList](https://github.com/XiomaraChungaCarrillo/SuperMarketList) | An early Swift and UIKit project exploring custom views and input validation for a shopping list. |
+| [NeuroCell AI](https://github.com/XiomaraChungaCarrillo/neurocell-ai) | A workshop starter for exploring brain cell gene expression. The demo uses synthetic data. |
 
-<h2> Bioinformática 🔬 ~ iOS Developer 👩🏻‍💻 ~ BioPython 👩‍🔬 </h2>
+## Scientific computing & bioengineering
 
+I studied bioengineering at UTEC in Peru, studied abroad at Tecnológico de Monterrey in Mexico and completed a research internship at the University of Alberta in Canada.
 
- <img src="https://phoneky.co.uk/thumbs/screensavers/down/new/love-romance/beatinghea_Gdp5beu9.gif" width="40"> <em><b>« Let's be that ray of hope🌠 so that humanity continues to believe that beautiful people of soul still exist 🦋 ››</b></em>
- 
- 
-<div style="display: inline_block"><br>
-  <img align="center" alt="bia-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="bia-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="bia-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="bia-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="bia-gitlab" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" />
-  <img align="center" alt="bia-git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img align="center" alt="bia-graphql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" />
-  <img align="center" alt="bia-jquery" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" />
-  <img align="center" alt="bia-figma" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
-</div>
-  
-![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
+Alongside my iOS work, I'm studying biological algorithms in Python. My next project is **BioAlgo Toolkit**. I'm starting with a small design question: how should a DNA sequence library handle whitespace, ambiguous bases and empty input?
+
+[Bioinformatics learning notes](https://github.com/XiomaraChungaCarrillo/bioinformatics-learning) · [LinkedIn](https://www.linkedin.com/in/chungaxiomara/) · [Instagram](https://www.instagram.com/diary_of_a_bioengineer/) · [TikTok](https://www.tiktok.com/@diaryofabioengineer)
